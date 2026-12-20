@@ -1,3 +1,11 @@
+> **The source for the demo of blackhighlighter is now located in the [`/demo/` subdirectory of the widget's repository](https://github.com/hostilefork/blackhighlighter/tree/master/demo).**
+>
+> The original motivation for putting the demo in a separate repository had been to show that the jQuery-UI dependency (for tab widgets and accordions) wasn't part of the widget itself.  With years passing between 2014 and 2026, everything the demo needed could be accomplished with conventional HTML/CSS...no jQuery-UI needed.  Many other dependencies were pulled out as well.
+>
+> This is just the historical archive of how the demo used to work.
+
+---
+
 The blackhighlighter.org repository contains a Node.JS-backed demonstration sandbox and interactive website for showing how to use the [blackhighlighter npm package](https://www.npmjs.org/package/blackhighlighter).  A deployment of this demo is available for testing online at:
 
 [http://blackhighlighter.org](http://blackhighlighter.org)
